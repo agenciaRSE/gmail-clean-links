@@ -2,7 +2,7 @@
 
 **A skill for Claude Code and Claude Desktop: emails that Claude writes with the Gmail connector keep their URLs exactly as you wrote them, without `google.com/url?q=` redirects.**
 
-[English](#why) · [Español](#-en-español)
+[English](#why) · [Español](#-en-español) · [Website](https://agenciarse.com/en/claude-skills/gmail-clean-links/)
 
 ## Why
 
@@ -131,5 +131,7 @@ Lo único que funciona es partir cada URL con `<span>` en `://` y en cada punto 
 **Instalación en Claude Code:** `/plugin marketplace add agenciaRSE/gmail-clean-links` y después `/plugin install gmail-clean-links@gmail-clean-links`. También puedes copiar `skills/gmail-clean-links` en `~/.claude/skills/`.
 
 **Instalación en Claude Desktop y claude.ai:** descarga `gmail-clean-links.zip` de la [última versión](https://github.com/agenciaRSE/gmail-clean-links/releases/latest) y súbelo en **Ajustes → Capacidades → Skills**.
+
+Más información en [agenciarse.com](https://agenciarse.com/skills-claude/gmail-clean-links/).
 
 Hecho por [AGENCIA RSE](https://agenciarse.com). Licencia MIT.
