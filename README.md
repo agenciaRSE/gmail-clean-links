@@ -26,7 +26,7 @@ Without the skill, the draft says:
 
 > You can log in at https://www.google.com/url?q=https://app.example.com/login&source=gmail&ust=1765300000000000&sa=E and the docs are at https://www.google.com/url?q=http://docs.example.com&source=gmail&ust=1765300000000000&sa=E
 
-With the skill, the draft says:
+With the skill, the draft says, and the recipient gets a normal clickable link:
 
 > You can log in at https://app.example.com/login and the docs are at docs.example.com
 
@@ -88,7 +88,7 @@ cd skills/gmail-clean-links/scripts && python -m unittest test_clean_links
 ## Limits
 
 - **No linked text**: an `<a href>` with its own text ("Open the dashboard") always gets the redirect. Put the full URL on its own line.
-- **Not clickable in the draft**: a split URL is plain text. The recipient can still copy it. Whether their mail client makes it clickable on display is not verified yet.
+- **Not clickable in the draft**: a split URL is plain text while you edit it. Once received, Gmail shows it as a normal clickable link to the real URL, without the redirect.
 ## Requirements and privacy
 
 - Python 3.9+, standard library only. No network calls, no dependencies.
@@ -126,7 +126,7 @@ Lo único que funciona es partir cada URL con `<span>` en `://` y en cada punto 
 - Claude escribe el correo en texto plano, lo convierte con `scripts/clean_links.py` y lo manda en `htmlBody`, nunca en `body`.
 - Parte URLs, `www.` y dominios sueltos; deja los correos como están; saca la puntuación final de la URL; escapa `<`, `>` y `&`, y pasa los saltos de línea a `<br>`.
 - Después lee el borrador y lo comprueba con `--check`, que falla si queda algún `google.com/url`.
-- Límites: no se puede enlazar un texto (`<a href>` siempre sale con redirección) y la URL partida no es clicable en el borrador.
+- Límites: no se puede enlazar un texto (`<a href>` siempre sale con redirección) y la URL partida no es clicable en el borrador, pero sí al recibirla: Gmail la muestra como un enlace normal a la URL real, sin redirección.
 
 **Instalación en Claude Code:** `/plugin marketplace add agenciaRSE/gmail-clean-links` y después `/plugin install gmail-clean-links@gmail-clean-links`. También puedes copiar `skills/gmail-clean-links` en `~/.claude/skills/`.
 

@@ -40,5 +40,5 @@ To fix a draft that already exists, call `update_draft` with the new `htmlBody`:
 ## Limits
 
 - There is no way to link text (`<a href>` "Dashboard"): the `href` always gets the redirect. Put the full URL on its own line.
-- A split URL is not clickable in the draft. The recipient can still copy it. Whether their mail client makes it clickable on display is not verified yet.
+- A split URL is not clickable in the draft, but it is once received: in Gmail the recipient sees a normal, clickable link to the real URL (checked on 2026-12-09).
 - Keep the formatting simple: the script only adds `<div>`, `<br>` and `<span>`. Do not add your own `<a href>`.
