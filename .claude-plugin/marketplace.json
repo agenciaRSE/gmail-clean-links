@@ -1,0 +1,19 @@
+{
+  "name": "gmail-clean-links",
+  "owner": {
+    "name": "Diego Meijide (AGENCIA RSE)",
+    "url": "https://agenciarse.com"
+  },
+  "metadata": {
+    "description": "Gmail Clean Links: emails written by Claude keep their URLs clean, without google.com/url redirects."
+  },
+  "plugins": [
+    {
+      "name": "gmail-clean-links",
+      "source": "./",
+      "description": "Stops the Gmail connector from turning the URLs and domains of your emails into google.com/url?q= redirect links.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

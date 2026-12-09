@@ -1,0 +1,13 @@
+{
+  "name": "gmail-clean-links",
+  "version": "1.0.0",
+  "description": "Stops the Gmail connector from turning the URLs and domains of your emails into google.com/url?q= redirect links. Links look and read exactly as you wrote them.",
+  "author": {
+    "name": "Diego Meijide (AGENCIA RSE)",
+    "url": "https://agenciarse.com"
+  },
+  "homepage": "https://github.com/agenciaRSE/gmail-clean-links",
+  "repository": "https://github.com/agenciaRSE/gmail-clean-links",
+  "license": "MIT",
+  "keywords": ["gmail", "email", "links", "redirect", "productivity"]
+}
